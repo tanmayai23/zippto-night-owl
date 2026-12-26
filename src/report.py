@@ -167,7 +167,7 @@ def body():
             table(["Contribution per order"] + CITIES, [[k[2:]] + [rs(ue[k, c]["contribution"], 2) for c in CITIES] for k in bands], [46, 28, 28, 28, 28], range(1, 5)),
             Spacer(1, 6), p("Before store cost, a night order earns ₹48.71. So the loss depends on how many orders share the store. Gurugram and Hyderabad get about "
               "23 orders per store-night, against 45 in Bengaluru and 40 in Mumbai."),
-            p("What would each city earn if everyone paid the fee?", H2), chart("scenario", draw_scenario),
+            p("What would each city earn if everyone paid the fee?", H2), chart("scenario", draw_scenario, h=2.2),
             p("Bars scale each experiment group's result up to all users in the city. Lines are 95% confidence intervals.", SMALL),
             table(["City", "Actual", "All pay ₹25", "95% interval", "All pay, refunds fully lost", "Orders a night, per store", "Needed"],
                   [[c, rs(S[c]["actual"]), rs(S[c]["paid_net"]), f"{rs(S[c]['paid_lo'])} to {rs(S[c]['paid_hi'])}", rs(S[c]["paid_net_refund_full"]),
