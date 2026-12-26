@@ -1,0 +1,137 @@
+{
+ "q01": [
+  {
+   "delivered_orders": 316981
+  }
+ ],
+ "q02": [
+  {
+   "rnk": 1,
+   "city": "Bengaluru",
+   "gmv": 32768928.7,
+   "refunds": 645156.96,
+   "net_gmv": 32123771.74
+  },
+  {
+   "rnk": 2,
+   "city": "Mumbai",
+   "gmv": 29750190.0,
+   "refunds": 586162.51,
+   "net_gmv": 29164027.49
+  },
+  {
+   "rnk": 3,
+   "city": "Gurugram",
+   "gmv": 17351666.92,
+   "refunds": 334294.26,
+   "net_gmv": 17017372.66
+  },
+  {
+   "rnk": 4,
+   "city": "Hyderabad",
+   "gmv": 17133019.82,
+   "refunds": 317167.3,
+   "net_gmv": 16815852.52
+  }
+ ],
+ "q03": [
+  {
+   "night_orders": 29343,
+   "all_orders": 173726,
+   "night_share_pct": 16.89
+  }
+ ],
+ "q04": [
+  {
+   "period": "Night",
+   "aov": 475.08
+  },
+  {
+   "period": "Day",
+   "aov": 575.3
+  }
+ ],
+ "q05": [
+  {
+   "period": "Night",
+   "on_time_pct": 80.31
+  },
+  {
+   "period": "Day",
+   "on_time_pct": 66.58
+  }
+ ],
+ "q06": [
+  {
+   "period": "Night",
+   "orders": 29343,
+   "contribution_per_order": -21.52
+  },
+  {
+   "period": "Day",
+   "orders": 144383,
+   "contribution_per_order": 97.17
+  }
+ ],
+ "q07": [
+  {
+   "city": "Hyderabad",
+   "night_orders": 5061,
+   "contribution_per_order": -52.14
+  },
+  {
+   "city": "Gurugram",
+   "night_orders": 5239,
+   "contribution_per_order": -50.65
+  },
+  {
+   "city": "Mumbai",
+   "night_orders": 8973,
+   "contribution_per_order": -9.41
+  },
+  {
+   "city": "Bengaluru",
+   "night_orders": 10070,
+   "contribution_per_order": -1.77
+  }
+ ],
+ "q08": [
+  {
+   "night_customers": 8968,
+   "repeat_customers": 7687,
+   "repeat_rate_pct": 85.72
+  }
+ ],
+ "q09": [
+  {
+   "period": "Night",
+   "refund_rate_pct": 2.72
+  },
+  {
+   "period": "Day",
+   "refund_rate_pct": 1.81
+  }
+ ],
+ "q10": [
+  {
+   "duplicate_rows_removed": 3702
+  }
+ ],
+ "q11": [
+  {
+   "utc_rows": 102224,
+   "raw_rows": 340249
+  }
+ ],
+ "q12": [
+  {
+   "free_users": 21098,
+   "free_night_orders": 15754.0,
+   "free_per_user": 0.7467,
+   "control_users": 20902,
+   "control_night_orders": 13589.0,
+   "control_per_user": 0.6501,
+   "lift_pct": 14.85
+  }
+ ]
+}

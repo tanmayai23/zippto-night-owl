@@ -1,0 +1,71 @@
+{
+ "issues": [
+  [
+   "Duplicate rows",
+   3702,
+   "Keep the first row per order_id"
+  ],
+  [
+   "  of which not identical as raw text",
+   2569,
+   "Match on order_id, not on the whole row"
+  ],
+  [
+   "City spelling variants",
+   102359,
+   "Map 13 spellings to 4 cities"
+  ],
+  [
+   "UTC timestamps",
+   102224,
+   "Add 5h30m to get IST"
+  ],
+  [
+   "  of which change night/day after the fix",
+   17710,
+   "Resolved by the IST conversion"
+  ],
+  [
+   "Refunds as negative rows",
+   10128,
+   "Move onto the parent order as refund_amount"
+  ],
+  [
+   "  of which stamped in the other window than their order",
+   4303,
+   "Use the time of the parent order"
+  ],
+  [
+   "Test orders",
+   917,
+   "Remove (customer C_TEST_QA, Rs 1)"
+  ],
+  [
+   "Cancelled orders",
+   8793,
+   "Remove, not delivered"
+  ]
+ ],
+ "steps": [
+  [
+   "Raw rows",
+   340249
+  ],
+  [
+   "After removing duplicates",
+   336547
+  ],
+  [
+   "After removing test orders",
+   335647
+  ],
+  [
+   "After folding refunds into orders",
+   325642
+  ],
+  [
+   "After removing cancelled orders",
+   316981
+  ]
+ ]
+}
