@@ -49,7 +49,8 @@ def table(head, rows, widths, right=()):
     body += [[Paragraph(str(v), NUM if i in right else CELL) for i, v in enumerate(r)] for r in rows]
     t = Table(body, colWidths=[w * mm for w in widths], repeatRows=1, hAlign="LEFT")
     t.setStyle(TableStyle([("LINEBELOW", (0, 0), (-1, 0), .8, colors.HexColor("#888888")), ("LINEBELOW", (0, 1), (-1, -1), .3, colors.HexColor("#dddddd")),
-                           ("VALIGN", (0, 0), (-1, -1), "TOP"), ("TOPPADDING", (0, 0), (-1, -1), 2.6), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.6)]))
+                           ("VALIGN", (0, 0), (-1, -1), "TOP"), ("TOPPADDING", (0, 0), (-1, -1), 2.6), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.6),
+                           ("LEFTPADDING", (0, 0), (-1, -1), 4), ("RIGHTPADDING", (0, 0), (-1, -1), 4)]))
     return t
 
 
@@ -89,7 +90,7 @@ def draw_scenario(ax):
         ax.bar([i + off for i in range(4)], y, .34, color=col, label=lab, yerr=err, error_kw=dict(lw=1, ecolor="#555555", capsize=2))
     ax.axhline(0, color="#888888", lw=.8)
     ax.set_xticks(range(4), CITIES)
-    ax.set_ylabel("8-week night contribution, ₹ thousand")
+    ax.set_ylabel("8-week total, ₹ thousand")
     ax.legend(frameon=False, loc="lower left")
 
 
@@ -161,9 +162,9 @@ def body():
             p("Net revenue is 22% of (GMV − discount) plus the delivery fee. Contribution is net revenue minus rider cost for that hour, ₹7 packaging and, "
               "at night, the store cost. Each of the 16 night stores is charged ₹2,300 for each of the 56 nights, ₹2,060,800 in total, shared across that store-night's orders. "
               "No store-night had zero orders, so nothing is left unallocated."),
-            table(["Hour band (all cities)", "GMV", "Discount", "Goods margin", "Fee", "Rider", "Packaging", "Store", "Contribution"],
+            table(["All cities", "GMV", "Discount", "Goods margin", "Fee", "Rider", "Packaging", "Store", "Contribution"],
                   [[k[2:]] + [rs(ue[k, None][c], 2) for c in ("gmv", "discount", "goods_margin", "delivery_fee", "rider_cost", "packaging_cost", "store_cost", "contribution")]
-                   for k in bands], [34, 16, 18, 15, 13.5, 13.5, 21, 13.5, 25.5], range(1, 9)), Spacer(1, 6),
+                   for k in bands], [33, 16, 18, 16.5, 15, 15, 20, 15, 23.5], range(1, 9)), Spacer(1, 6),
             table(["Contribution per order"] + CITIES, [[k[2:]] + [rs(ue[k, c]["contribution"], 2) for c in CITIES] for k in bands], [46, 28, 28, 28, 28], range(1, 5)),
             Spacer(1, 6), p("Before store cost, a night order earns ₹48.71. So the loss depends on how many orders share the store. Gurugram and Hyderabad get about "
               "23 orders per store-night, against 45 in Bengaluru and 40 in Mumbai."),
